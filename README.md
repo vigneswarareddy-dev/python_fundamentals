@@ -1,5 +1,4 @@
 # python_fundamentals
-# Python Fundamentals
 
 A repository containing Python programs, practice exercises, and implementations of various Python concepts.
 
