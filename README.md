@@ -46,5 +46,5 @@ This repository represents my progress as I learn Python from the basics and mov
 
 I'll keep updating it with new topics, practice problems, and projects as I continue learning.
 
-Learning every day. Coding every day. Improving every day! 🚀
+Learning every day. Coding every day. Improving every day! 
 
