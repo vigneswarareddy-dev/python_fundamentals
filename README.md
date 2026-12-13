@@ -39,3 +39,11 @@ python_fundamentals/
 - Git
 - GitHub
 
+  📈 Learning Journey
+
+This repository represents my progress as I learn Python from the basics and move towards more advanced concepts.
+
+I'll keep updating it with new topics, practice problems, and projects as I continue learning.
+
+Learning every day. Coding every day. Improving every day! 🚀
+
